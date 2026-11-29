@@ -30,7 +30,7 @@ All modules work flawlessly in all game modes. Works on Steam.
   </tr>
   <tr>
     <td align="center"><img src="img/in-game-4-min-1024x558.png" width="480" alt="Panel 3"></td>
-    <td align="center"><img src="Ingame-1-min-1024x558.png" width="480" alt="Panel 4"></td>
+    <td align="center"><img src="img/image.png" width="480" alt="Panel 4"></td>
   </tr>
 </table>
 
