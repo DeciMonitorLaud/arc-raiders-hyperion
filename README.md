@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/88a78ed5-d301-453d-afdd-4edb404fff42" />
+<img width="1920" height="1080" alt="image" src="img/Ingame-1-min-1024x558.png" />
 
 <br/>
 
