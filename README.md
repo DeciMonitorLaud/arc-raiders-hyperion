@@ -51,7 +51,7 @@ But Arc Raiders is **brutal**. The **ARC machines** hit hard. The **other raider
 ## 🔗 Download
 
 [![Download Arc Raiders Hyperion cheat crack 2026](https://img.shields.io/badge/DOWNLOAD-HERE-FF6B00?style=for-the-badge&logo=download&logoColor=white)](https://github.com/DeciMonitorLaud/arc-raiders-hyperion/releases)
-🔐 Archive Password: Hyperion2026
+<br>🔐 Archive Password: Hyperion2026
 Thanks for using it!
 
 ---
@@ -312,6 +312,8 @@ The cheat ships with a full-featured config system — every setting can be save
 ## 📥 Download Arc Raiders Hyperion cheat crack 2026
 
 [![Download Arc Raiders Hyperion cheat crack 2026](https://img.shields.io/badge/DOWNLOAD-HERE-FF6B00?style=for-the-badge&logo=download&logoColor=white)](https://github.com/DeciMonitorLaud/arc-raiders-hyperion/releases)
+<br>🔐 Archive Password: Hyperion2026
+Thanks for using it!
 
 ---
 
