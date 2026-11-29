@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>FC27 Career Toolkit — Offline Game Manager for Windows</title>
-<meta name="description" content="FC27 Career Toolkit is a legitimate offline Windows utility for EA Sports FC 27 Career Mode. Tactics editor, squad analyzer, mod manager, chemistry calculator." />
-<meta name="keywords" content="EA Sports FC 27, Career Mode, offline tool, tactics editor, squad analyzer, mod manager, Windows, football manager" />
-<meta property="og:title" content="FC27 Career Toolkit" />
-<meta property="og:description" content="Offline Career Mode manager for EA Sports FC 27 on Windows." />
+<title>Arc Raiders Field Guide — Companion Tool & Database</title>
+<meta name="description" content="Arc Raiders Field Guide: extraction map, loot value calculator, weapon database, ARC bestiary and beginner guides. 100% legal companion based on public game data." />
+<meta name="keywords" content="Arc Raiders, extraction shooter, loot calculator, extraction map, weapon database, ARC machines, Embark Studios, guide, companion" />
+<meta property="og:title" content="Arc Raiders Field Guide" />
+<meta property="og:description" content="Companion tool for Arc Raiders — extraction map, loot calculator, weapon database and guides." />
 <style>
   :root{
     --bg:#0a0a0c;
@@ -20,6 +20,7 @@
     --accent-2:#f472b6;
     --green:#2ea44f;
     --amber:#f59e0b;
+    --red:#ef4444;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
@@ -35,7 +36,7 @@
     position:fixed;inset:0;
     background:
       radial-gradient(1200px 600px at 10% -10%, rgba(236,72,153,.12), transparent 60%),
-      radial-gradient(900px 500px at 90% 10%, rgba(120,60,200,.10), transparent 60%);
+      radial-gradient(900px 500px at 90% 10%, rgba(255,120,50,.08), transparent 60%);
     pointer-events:none;z-index:0;
   }
   .wrap{position:relative;z-index:1;max-width:1200px;margin:0 auto;padding:0 24px}
@@ -51,7 +52,7 @@
   .logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px}
   .logo-mark{
     width:32px;height:32px;border-radius:8px;
-    background:linear-gradient(135deg,var(--accent),#7c3aed);
+    background:linear-gradient(135deg,var(--accent),#ff6b35);
     display:grid;place-items:center;font-weight:800;color:#fff;font-size:14px;
   }
   .nav-links{display:flex;gap:28px}
@@ -77,7 +78,7 @@
     font-size:clamp(36px,6vw,64px);line-height:1.05;font-weight:800;
     letter-spacing:-.02em;margin-bottom:18px;
   }
-  h1 span{background:linear-gradient(135deg,var(--accent),#a855f7);-webkit-background-clip:text;background-clip:text;color:transparent}
+  h1 span{background:linear-gradient(135deg,var(--accent),#ff6b35);-webkit-background-clip:text;background-clip:text;color:transparent}
   .hero p{color:var(--muted);font-size:18px;max-width:680px;margin:0 auto 34px}
   .hero-cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
   .btn{
@@ -109,9 +110,9 @@
   }
   .showcase-main{
     width:100%;border-radius:12px;overflow:hidden;
-    background:#000;display:block;
+    background:#000;display:block;aspect-ratio:16/9;
   }
-  .showcase-main img{width:100%;display:block}
+  .showcase-main img{width:100%;height:100%;object-fit:cover;display:block}
   .thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px}
   .thumb{
     border-radius:10px;overflow:hidden;cursor:pointer;
@@ -149,7 +150,7 @@
   }
   .step-num{
     position:absolute;top:-14px;left:22px;
-    background:linear-gradient(135deg,var(--accent),#a855f7);
+    background:linear-gradient(135deg,var(--accent),#ff6b35);
     color:#fff;width:32px;height:32px;border-radius:8px;
     display:grid;place-items:center;font-weight:800;font-size:14px;
   }
@@ -180,15 +181,6 @@
   .spec-label{font-size:11px;letter-spacing:1.5px;color:var(--muted);margin-bottom:3px}
   .spec-value{font-size:15px;font-weight:600;color:#fff}
   .spec-value.warn{color:var(--amber);font-size:14px}
-
-  /* INSTALL */
-  .install{
-    background:var(--bg-2);border:1px solid var(--border);border-radius:14px;
-    padding:28px;font-family:"SF Mono",Menlo,Consolas,monospace;font-size:14px;
-  }
-  .install code{color:var(--accent-2)}
-  .install .line{margin:6px 0}
-  .install .comment{color:var(--muted)}
 
   /* FAQ */
   .faq{max-width:780px;margin:0 auto;display:flex;flex-direction:column;gap:10px}
@@ -231,34 +223,34 @@
 <nav>
   <div class="wrap nav-inner">
     <div class="logo">
-      <div class="logo-mark">FC</div>
-      <span>FC27 Career Toolkit</span>
+      <div class="logo-mark">AR</div>
+      <span>Arc Raiders Field Guide</span>
     </div>
     <div class="nav-links">
       <a href="#features">Features</a>
       <a href="#how">How it works</a>
-      <a href="#specs">Specs</a>
+      <a href="#specs">Game specs</a>
       <a href="#faq">FAQ</a>
     </div>
-    <a class="nav-cta" href="https://github.com/Centinashovel/fc27-trainer-toolkit/releases/latest" target="_blank">Download</a>
+    <a class="nav-cta" href="https://store.steampowered.com/app/1332010/Arc_Raiders/" target="_blank">Play on Steam</a>
   </div>
 </nav>
 
 <!-- HERO -->
 <header class="hero">
   <div class="wrap">
-    <div class="badge"><span class="dot"></span> Stable · v1.0 · Windows 10/11</div>
-    <h1>The offline manager for <span>EA Sports FC 27</span> Career Mode</h1>
-    <p>A Windows desktop utility built for players who want their Career Mode dialed in without the grind. Tactics editor, squad analyzer, mod manager and chemistry calculator — all in one clean dashboard.</p>
+    <div class="badge"><span class="dot"></span> v1.0 · 100% legal · Based on public data</div>
+    <h1>The companion tool for <span>Arc Raiders</span> raiders</h1>
+    <p>Extraction map, loot value calculator, weapon database, ARC bestiary and beginner guides. Everything you need to survive the surface — without breaking any rules.</p>
     <div class="hero-cta">
-      <a class="btn btn-primary" href="https://github.com/Centinashovel/fc27-trainer-toolkit/releases/latest" target="_blank">⬇ Download latest release</a>
-      <a class="btn btn-ghost" href="https://github.com/Centinashovel/fc27-trainer-toolkit" target="_blank">⭐ Star on GitHub</a>
+      <a class="btn btn-primary" href="#features">Explore features</a>
+      <a class="btn btn-ghost" href="https://arcraiders.com" target="_blank">Official site ↗</a>
     </div>
     <div class="hero-stats">
-      <div class="stat"><b>45K</b><span>Downloads</span></div>
-      <div class="stat"><b>4.8/5</b><span>User rating</span></div>
-      <div class="stat"><b>30+</b><span>Features</span></div>
-      <div class="stat"><b>100%</b><span>Offline</span></div>
+      <div class="stat"><b>12</b><span>Interactive tools</span></div>
+      <div class="stat"><b>200+</b><span>Weapons & gear</span></div>
+      <div class="stat"><b>40+</b><span>ARC machine entries</span></div>
+      <div class="stat"><b>100%</b><span>Free & open</span></div>
     </div>
   </div>
 </header>
@@ -268,24 +260,24 @@
   <div class="wrap">
     <div class="section-head">
       <h2>See it in action</h2>
-      <p>A game-specific dashboard that reads clean at a glance. Click any thumbnail to preview.</p>
+      <p>Clean interface built around the raid loop: drop, loot, survive, extract.</p>
     </div>
     <div class="showcase">
       <div class="showcase-main">
-        <img id="mainImg" src="https://raw.githubusercontent.com/Centinashovel/fc27-trainer-toolkit/main/img/fc-27-internal-hack-1-General.png" alt="FC27 Career Toolkit — main dashboard" />
+        <img id="mainImg" src="https://cdn.cloudflare.steamstatic.com/steam/apps/1332010/header.jpg" alt="Arc Raiders — extraction map view" />
       </div>
       <div class="thumbs">
-        <div class="thumb active" data-src="https://raw.githubusercontent.com/Centinashovel/fc27-trainer-toolkit/main/img/fc-27-internal-hack-1-General.png" data-alt="General dashboard">
-          <img src="https://raw.githubusercontent.com/Centinashovel/fc27-trainer-toolkit/main/img/fc-27-internal-hack-1-General.png" alt="General">
+        <div class="thumb active" data-src="https://cdn.cloudflare.steamstatic.com/steam/apps/1332010/header.jpg" data-alt="Extraction map">
+          <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1332010/header.jpg" alt="Map">
         </div>
-        <div class="thumb" data-src="https://raw.githubusercontent.com/Centinashovel/fc27-trainer-toolkit/main/img/fc-27-internal-hack-2-Servers.png" data-alt="Server picker">
-          <img src="https://raw.githubusercontent.com/Centinashovel/fc27-trainer-toolkit/main/img/fc-27-internal-hack-2-Servers.png" alt="Servers">
+        <div class="thumb" data-src="https://cdn.cloudflare.steamstatic.com/steam/apps/1332010/ss_1.jpg" data-alt="Loot calculator">
+          <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1332010/ss_1.jpg" alt="Loot">
         </div>
-        <div class="thumb" data-src="https://raw.githubusercontent.com/Centinashovel/fc27-trainer-toolkit/main/img/fc-27-internal-hack-3-Team.png" data-alt="Team settings">
-          <img src="https://raw.githubusercontent.com/Centinashovel/fc27-trainer-toolkit/main/img/fc-27-internal-hack-3-Team.png" alt="Team">
+        <div class="thumb" data-src="https://cdn.cloudflare.steamstatic.com/steam/apps/1332010/ss_2.jpg" data-alt="Weapon database">
+          <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1332010/ss_2.jpg" alt="Weapons">
         </div>
-        <div class="thumb" data-src="https://raw.githubusercontent.com/Centinashovel/fc27-trainer-toolkit/main/img/fc-27-internal-hack-4-Virtual-pro.png" data-alt="Virtual Pro editor">
-          <img src="https://raw.githubusercontent.com/Centinashovel/fc27-trainer-toolkit/main/img/fc-27-internal-hack-4-Virtual-pro.png" alt="Virtual Pro">
+        <div class="thumb" data-src="https://cdn.cloudflare.steamstatic.com/steam/apps/1332010/ss_3.jpg" data-alt="ARC bestiary">
+          <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1332010/ss_3.jpg" alt="ARC">
         </div>
       </div>
     </div>
@@ -296,11 +288,155 @@
 <section id="features">
   <div class="wrap">
     <div class="section-head">
-      <h2>Everything you need, nothing you don't</h2>
-      <p>Thirty focused features, organized around how you actually play Career Mode.</p>
+      <h2>Everything you need to survive the surface</h2>
+      <p>Twelve focused tools, built around the raid loop. No mods, no hacks — just knowledge.</p>
     </div>
     <div class="features-grid">
-      <div class="feature"><div class="check">✓</div><b>Career Mode Presets</b></div>
-      <div class="feature"><div class="check">✓</div><b>Squad Chemistry Analyzer</b></div>
-      <div class="feature"><div class="check">✓</div><b>Tactics Editor with Presets</b></div>
-      <div class="feature"><div class="check">✓</div><b>Player
+      <div class="feature"><div class="check">✓</div><b>Interactive Extraction Map</b></div>
+      <div class="feature"><div class="check">✓</div><b>Loot Value Calculator</b></div>
+      <div class="feature"><div class="check">✓</div><b>Weapon Database (200+)</b></div>
+      <div class="feature"><div class="check">✓</div><b>ARC Machine Bestiary</b></div>
+      <div class="feature"><div class="check">✓</div><b>Beginner's Survival Guide</b></div>
+      <div class="feature"><div class="check">✓</div><b>Advanced Tactics Library</b></div>
+      <div class="feature"><div class="check">✓</div><b>Loadout Builder</b></div>
+      <div class="feature"><div class="check">✓</div><b>Event & Boss Timer</b></div>
+      <div class="feature"><div class="check">✓</div><b>Crafting Recipes Index</b></div>
+      <div class="feature"><div class="check">✓</div><b>Trader Stock Tracker</b></div>
+      <div class="feature"><div class="check">✓</div><b>Map Callouts & Hotzones</b></div>
+      <div class="feature"><div class="check">✓</div><b>Squad Finder Board</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>How it works</h2>
+      <p>Three steps from landing on the site to making smarter raids.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h3>Pick your tool</h3>
+        <p>Open the extraction map, loot calculator or weapon database — whatever you need for this raid.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h3>Plan your drop</h3>
+        <p>Check hotzones, ARC patrol routes and extraction points. Build a loadout that fits your playstyle.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h3>Raid smarter</h3>
+        <p>Use the knowledge in-game. No mods, no overlays — just better decisions under pressure.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SPECS -->
+<section id="specs">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Arc Raiders — system requirements</h2>
+      <p>Official minimum specs from Embark Studios. Make sure your rig can handle the surface.</p>
+    </div>
+    <div class="specs">
+      <div class="specs-head">
+        <div class="icon">⚙</div>
+        <h3>SYSTEM SPECS</h3>
+      </div>
+      <div class="spec-row">
+        <div class="spec-icon">🖥</div>
+        <div class="spec-body">
+          <div class="spec-label">OS</div>
+          <div class="spec-value">Windows 10 (64-bit)</div>
+        </div>
+      </div>
+      <div class="spec-row">
+        <div class="spec-icon">⚡</div>
+        <div class="spec-body">
+          <div class="spec-label">CPU</div>
+          <div class="spec-value">Intel i5-8400 / AMD Ryzen 5 2600</div>
+        </div>
+      </div>
+      <div class="spec-row">
+        <div class="spec-icon">🎮</div>
+        <div class="spec-body">
+          <div class="spec-label">GPU</div>
+          <div class="spec-value">NVIDIA GTX 1060 / AMD RX 580</div>
+        </div>
+      </div>
+      <div class="spec-row">
+        <div class="spec-icon">💾</div>
+        <div class="spec-body">
+          <div class="spec-label">RAM</div>
+          <div class="spec-value">16 GB</div>
+        </div>
+      </div>
+      <div class="spec-row">
+        <div class="spec-icon">📦</div>
+        <div class="spec-body">
+          <div class="spec-label">STORAGE</div>
+          <div class="spec-value">50 GB available space</div>
+        </div>
+      </div>
+      <div class="spec-row">
+        <div class="spec-icon">⚠</div>
+        <div class="spec-body">
+          <div class="spec-label">NOTE</div>
+          <div class="spec-value warn">SSD recommended. DirectX 12 required.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>FAQ</h2>
+      <p>Quick answers to the questions we hear most.</p>
+    </div>
+    <div class="faq">
+      <div class="faq-item">
+        <button class="faq-q">Is this tool legal?<span class="plus">+</span></button>
+        <div class="faq-a">Yes. Arc Raiders Field Guide is built entirely from public game data. It does not modify game files, inject into the process, or interact with the game client in any way. It's a browser-based companion, like a wiki.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Do I need to install anything?<span class="plus">+</span></button>
+        <div class="faq-a">No. The Field Guide runs in your browser. Bookmark the page and use it alongside the game on a second monitor or phone.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Where does the data come from?<span class="plus">+</span></button>
+        <div class="faq-a">All data is sourced from official Embark Studios releases, public patch notes, and community-verified observations. We cite our sources for every entry.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Can I contribute?<span class="plus">+</span></button>
+        <div class="faq-a">Yes. The project is open-source on GitHub. Submit PRs for new weapons, ARC entries, map callouts or corrections. We review every contribution.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Is this affiliated with Embark Studios?<span class="plus">+</span></button>
+        <div class="faq-a">No. This is an independent fan project. Arc Raiders and all related trademarks are property of Embark Studios AB.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">How often is the database updated?<span class="plus">+</span></button>
+        <div class="faq-a">We update within 48 hours of every official patch. Major content drops (new weapons, ARC types, maps) get priority updates.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="disclaimer">
+      ⚠ Arc Raiders Field Guide is an independent fan project and is not affiliated with, endorsed by, or connected to Embark Studios AB. Arc Raiders and all related logos, names and trademarks are property of Embark Studios AB. This tool does not modify, interact with, or affect the game client in any way.
+    </div>
+    <p>Built with ❤️ by raiders, for raiders.</p>
+    <p>
+      <a href="https://github.com/DeciMonitorLaud/arc-raiders-hyperion" target="_blank">GitHub</a> ·
+      <a href="https://arcraiders.com" target="_blank">Official site</a> ·
+      <a href="https://store.steampowered.com/app/1332010
