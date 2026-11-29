@@ -5,7 +5,7 @@
 <br/>
 
 <img src="https://img.shields.io/badge/Status-UNDETECTED-FF6B00?style=for-the-badge&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/Version-v2.1.1-FF6B00?style=for-the-badge&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/Version-v11.7-FF6B00?style=for-the-badge&labelColor=0D1117" />
 <img src="https://img.shields.io/badge/Platform-Windows_10%2F11-FF6B00?style=for-the-badge&labelColor=0D1117" />
 <img src="https://img.shields.io/badge/Updates-Daily-FF6B00?style=for-the-badge&labelColor=0D1117" />
 <img src="https://img.shields.io/badge/Architecture-x64-FF6B00?style=for-the-badge&labelColor=0D1117" />
