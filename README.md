@@ -15,7 +15,7 @@
 
 <br/>
 
-# 🎯 Arc Raiders Hyperion cheat crack 2026
+# 🎯 Arc Raiders Hyperion cheat crack 2026 (trainer)
 
 
 All modules work flawlessly in all game modes. Works on Steam.
