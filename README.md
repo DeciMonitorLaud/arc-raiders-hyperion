@@ -320,13 +320,6 @@ The cheat ships with a full-featured config system — every setting can be save
 
 <br/>
 
-[![Discord](https://img.shields.io/badge/Discord-Join_Server-FF6B00?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/arcraiders)
-[![Telegram](https://img.shields.io/badge/Telegram-Join_Channel-FF6B00?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/arcraiders)
-[![YouTube](https://img.shields.io/badge/YouTube-Subscribe-FF6B00?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@arcraiders)
-
-<br/>
-
-[![License](https://img.shields.io/badge/License-MIT-FF6B00?style=flat-square&logo=github&labelColor=0D1117)](https://github.com)
 [![Status](https://img.shields.io/badge/Status-UNDETECTED-FF6B00?style=flat-square)](https://github.com)
 [![Version](https://img.shields.io/badge/Version-v2.1.1-FF6B00?style=flat-square)](https://github.com)
 
