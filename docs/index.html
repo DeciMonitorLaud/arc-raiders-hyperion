@@ -431,4 +431,33 @@
     <p>
       <a href="https://github.com/DeciMonitorLaud/arc-raiders-hyperion" target="_blank">GitHub</a> ·
       <a href="https://arcraiders.com" target="_blank">Official site</a> ·
-      <a href="https://store.steampowered.com/app/1332010
+      <a href="https://store.steampowered.com/app/1332010/Arc_Raiders/" target="_blank">Steam</a>
+    </p>
+    <p style="margin-top:14px;opacity:.6">© 2026 Arc Raiders Field Guide · MIT License</p>
+  </div>
+</footer>
+
+<script>
+  // Showcase thumbnails
+  const mainImg = document.getElementById('mainImg');
+  document.querySelectorAll('.thumb').forEach(t=>{
+    t.addEventListener('click',()=>{
+      document.querySelectorAll('.thumb').forEach(x=>x.classList.remove('active'));
+      t.classList.add('active');
+      mainImg.src = t.dataset.src;
+      mainImg.alt = t.dataset.alt;
+    });
+  });
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-item').forEach(item=>{
+    item.querySelector('.faq-q').addEventListener('click',()=>{
+      const open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));
+      if(!open) item.classList.add('open');
+    });
+  });
+</script>
+
+</body>
+</html>
