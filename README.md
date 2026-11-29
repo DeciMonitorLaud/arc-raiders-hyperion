@@ -25,12 +25,12 @@ All modules work flawlessly in all game modes. Works on Steam.
 
 <table>
   <tr>
-    <td align="center"><img src="img/fc-27-internal-hack-1-General.png" width="480" alt="Panel 1"></td>
-    <td align="center"><img src="img/fc-27-internal-hack-2-Servers.png" width="480" alt="Panel 2"></td>
+    <td align="center"><img src="img/In-game-2-min-1024x560.png" width="480" alt="Panel 1"></td>
+    <td align="center"><img src="img/In-game-3-min-1024x554.png" width="480" alt="Panel 2"></td>
   </tr>
   <tr>
-    <td align="center"><img src="img/fc-27-internal-hack-3-Team.png" width="480" alt="Panel 3"></td>
-    <td align="center"><img src="img/fc-27-internal-hack-4-Virtual-pro.png" width="480" alt="Panel 4"></td>
+    <td align="center"><img src="img/in-game-4-min-1024x558.png" width="480" alt="Panel 3"></td>
+    <td align="center"><img src="Ingame-1-min-1024x558.png" width="480" alt="Panel 4"></td>
   </tr>
 </table>
 
