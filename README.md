@@ -321,6 +321,6 @@ The cheat ships with a full-featured config system — every setting can be save
 <br/>
 
 [![Status](https://img.shields.io/badge/Status-UNDETECTED-FF6B00?style=flat-square)](https://github.com)
-[![Version](https://img.shields.io/badge/Version-v2.1.1-FF6B00?style=flat-square)](https://github.com)
+[![Version](https://img.shields.io/badge/Version-v11.7-FF6B00?style=flat-square)](https://github.com)
 
 </div>
