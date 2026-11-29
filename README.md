@@ -23,6 +23,17 @@ All modules work flawlessly in all game modes. Works on Steam.
 
 ---
 
+<table>
+  <tr>
+    <td align="center"><img src="img/fc-27-internal-hack-1-General.png" width="480" alt="Panel 1"></td>
+    <td align="center"><img src="img/fc-27-internal-hack-2-Servers.png" width="480" alt="Panel 2"></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="img/fc-27-internal-hack-3-Team.png" width="480" alt="Panel 3"></td>
+    <td align="center"><img src="img/fc-27-internal-hack-4-Virtual-pro.png" width="480" alt="Panel 4"></td>
+  </tr>
+</table>
+
 ## 📖 The Story Behind the Cheat
 
 Arc Raiders launched in **October 2025** as Embark Studios' **PvPvE extraction shooter** — a game where you drop into a ruined surface, fight ARC machines and rival raiders, and try to extract with loot before you lose everything. With **over 700,000 concurrent players** at launch, it became one of the biggest extraction shooters of the year.
